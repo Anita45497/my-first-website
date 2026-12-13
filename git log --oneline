@@ -1,0 +1,17 @@
+[33mcommit c82ba5a601e703b69fb69a32179d34e9b587e6b0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Anita Chhetri <chhetrianita373>
+Date:   Sun Dec 13 08:21:29 2026 +0545
+
+    Add footer to home page
+
+[33mcommit e1ae3bdcfe61ce512380ab8fdb5ab55788239c6d[m
+Author: Anita Chhetri <chhetrianita373>
+Date:   Sun Dec 13 08:17:58 2026 +0545
+
+    Add CSS styling
+
+[33mcommit 6add5e9ebdc45f91573f8db920cb2afc0705b874[m
+Author: Anita Chhetri <chhetrianita373>
+Date:   Sun Dec 13 08:15:01 2026 +0545
+
+    Add initial project structure and home page
